@@ -1,11 +1,11 @@
 <p align="center">
-  <a href="https://accelerat.eu/"><img src="assets/stack-banner.gif" alt="Accelerat — Deep Security for Physical AI and Critical Systems." width="100%"></a>
+  <a href="https://accelerat.eu/"><img src="https://raw.githubusercontent.com/accelerat-team/.github/main/assets/stack-banner.gif" alt="Accelerat — Deep Security for Physical AI and Critical Systems." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://accelerat.eu/"><img src="assets/globe.svg" width="15" height="15" alt=""> Website</a> &nbsp;&nbsp;
-  <a href="https://docs.accelerat.eu/"><img src="assets/book.svg" width="15" height="15" alt=""> Documentation</a> &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/company/accelerat-srl/"><img src="assets/linkedin.svg" width="15" height="15" alt=""> LinkedIn</a>
+  <a href="https://accelerat.eu/"><img src="https://raw.githubusercontent.com/accelerat-team/.github/main/assets/globe.svg" width="15" height="15" alt=""> Website</a> &nbsp;&nbsp;
+  <a href="https://docs.accelerat.eu/"><img src="https://raw.githubusercontent.com/accelerat-team/.github/main/assets/book.svg" width="15" height="15" alt=""> Documentation</a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/company/accelerat-srl/"><img src="https://raw.githubusercontent.com/accelerat-team/.github/main/assets/linkedin.svg" width="15" height="15" alt=""> LinkedIn</a>
 </p>
 
 ---
@@ -19,6 +19,6 @@ Born from research at Scuola Superiore Sant’Anna, we build technology for robo
 ### Engineering domains
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/domains-dark.svg">
-  <img src="assets/domains-light.svg" width="100%" alt="Virtualization, cybersecurity, real-time computing, and embedded systems">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/accelerat-team/.github/main/assets/domains-dark.svg">
+  <img src="https://raw.githubusercontent.com/accelerat-team/.github/main/assets/domains-light.svg" width="100%" alt="Virtualization, cybersecurity, real-time computing, and embedded systems">
 </picture>
